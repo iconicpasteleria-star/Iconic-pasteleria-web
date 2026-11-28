@@ -217,7 +217,10 @@
 
   .order-btn{display:block;width:100%;text-align:center;margin-top:14px;font-family:'Space Mono',monospace;font-weight:700;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream);background:var(--wine);border:1px solid var(--wine);border-radius:0;padding:16px;transition:all .3s}
   .order-btn:hover{background:var(--ink);border-color:var(--ink)}
-  .order-btn.disabled{background:none;color:var(--ink);border-color:var(--cream-2);opacity:0.5;pointer-events:none}
+  .order-btn.disabled{background:none;color:var(--ink);border-color:var(--cream-2);opacity:0.5}
+  #stripe-link.disabled{cursor:not-allowed}
+  .order-note.flash,#order-note.flash{animation:noteFlash 1.2s ease}
+  @keyframes noteFlash{0%,100%{background:transparent}30%{background:#F3EFE8}}
   .order-btn.outline{background:none;color:var(--wine);margin-top:36px}
   .order-btn.outline:hover{background:var(--wine);color:var(--cream)}
   .order-btn.outline.disabled{color:var(--ink);opacity:0.5}
@@ -436,6 +439,16 @@
   #step3-note.err{color:#b3261e;opacity:1}
   @media(max-width:1000px){#nombre-input,#whatsapp-input,#email-input{padding:14px 16px}}
   @media(min-width:1001px){#step3-next{margin-top:auto}}
+</style>
+<style id="fluid-screens">
+/* Pantallas grandes: escala todo el sitio para que no queden bandas vacias ni se vea pequeno */
+html{-webkit-text-size-adjust:100%}
+img,video{max-width:100%}
+@media(min-width:1440px){html{zoom:1.1}}
+@media(min-width:1680px){html{zoom:1.25}}
+@media(min-width:1920px){html{zoom:1.4}}
+@media(min-width:2300px){html{zoom:1.7}}
+@media(min-width:2800px){html{zoom:2}}
 </style>
 </head>
 <body>
@@ -2620,7 +2633,18 @@
 
   const ZAPIER_WEBHOOK_URL = 'https://hook.eu1.make.com/hw1uvf3owl76bkbtu0iw561yup5r6wmd';
   document.getElementById('stripe-link').addEventListener('click', function(e){
-    if(this.classList.contains('disabled')) { e.preventDefault(); return; }
+    if(this.classList.contains('disabled')) {
+      e.preventDefault();
+      /* En vez de no hacer nada: avisamos qué falta */
+      const nt = document.getElementById('order-note');
+      if(nt){
+        nt.classList.remove('flash'); void nt.offsetWidth; nt.classList.add('flash');
+        nt.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+      const tc = document.getElementById('acepta-terminos');
+      if(tc && !tc.checked){ try{ tc.focus({preventScroll:true}); }catch(err){} }
+      return;
+    }
     const sabor = flavorSel || 'sin especificar';
     const color = colorSel || 'sin especificar';
     const total = (sizePrice * qty) + (entrega === 'delivery' ? deliveryFee : 0);

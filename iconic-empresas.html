@@ -148,6 +148,16 @@
     .reveal{opacity:1!important;transform:none!important;transition:none!important}
   }
 </style>
+<style id="fluid-screens">
+/* Pantallas grandes: escala todo el sitio para que no queden bandas vacias ni se vea pequeno */
+html{-webkit-text-size-adjust:100%}
+img,video{max-width:100%}
+@media(min-width:1440px){html{zoom:1.1}}
+@media(min-width:1680px){html{zoom:1.25}}
+@media(min-width:1920px){html{zoom:1.4}}
+@media(min-width:2300px){html{zoom:1.7}}
+@media(min-width:2800px){html{zoom:2}}
+</style>
 </head>
 <body>
 <style>

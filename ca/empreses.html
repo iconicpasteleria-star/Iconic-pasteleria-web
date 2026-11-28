@@ -168,6 +168,16 @@
     .reveal{opacity:1!important;transform:none!important;transition:none!important}
   }
 </style>
+<style id="fluid-screens">
+/* Pantallas grandes: escala todo el sitio para que no queden bandas vacias ni se vea pequeno */
+html{-webkit-text-size-adjust:100%}
+img,video{max-width:100%}
+@media(min-width:1440px){html{zoom:1.1}}
+@media(min-width:1680px){html{zoom:1.25}}
+@media(min-width:1920px){html{zoom:1.4}}
+@media(min-width:2300px){html{zoom:1.7}}
+@media(min-width:2800px){html{zoom:2}}
+</style>
 <style id="i18n-css">.lang-sw{display:inline-flex;align-items:center;gap:0;font-family:"Space Mono",monospace;font-weight:700;font-size:11px;letter-spacing:1px;text-transform:uppercase;white-space:nowrap}.lang-sw a,.lang-sw button{display:inline-block;text-decoration:none;background:none;border:0;margin:0;padding:8px 5px;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;cursor:pointer;opacity:.45;transition:opacity .2s;min-height:36px;-webkit-tap-highlight-color:transparent}.lang-sw a:hover,.lang-sw button:hover{opacity:.85}.lang-sw [aria-pressed="true"]{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.lang-sw a+a::before,.lang-sw a+button::before,.lang-sw button+a::before,.lang-sw button+button::before{content:"/";display:inline-block;margin-right:6px;opacity:.35;text-decoration:none}@media(max-width:1000px){nav .nr a{display:none}}@media(max-width:640px){.lang-desk{display:none!important}}@media(min-width:641px){.lang-mob{display:none!important}}@media(max-width:380px){.lang-sw{font-size:10px;letter-spacing:.5px}.lang-sw a,.lang-sw button{padding:8px 3px}}</style></head>
 <body>
 <style>
