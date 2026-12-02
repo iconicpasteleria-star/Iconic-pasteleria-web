@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-memory-cake-con-foto.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/memory-cake.webp" alt="Tarta Memory Cake con Foto"></div><div class="n">Tarta Memory Cake con Foto</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-frambuesas-y-crema.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-fresa.webp" alt="Tarta Frambuesas y Crema"></div><div class="n">Tarta Frambuesas y Crema</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-de-petalos-color-vino.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petalos-vino.webp" alt="Tarta de pétalos color vino"></div><div class="n">Tarta de pétalos color vino</div><div class="pr">Desde 80€</div></a><a class="rel-card" href="../tartas/tarta-cumpleanos-sprinkles.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/birthday-3.webp" alt="Tarta Cumpleaños Sprinkles"></div><div class="n">Tarta Cumpleaños Sprinkles</div><div class="pr">Desde 55€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-memory-cake-con-foto.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/memory-cake.webp" alt="Tarta Memory Cake con Foto"></div><div class="n">Tarta Memory Cake con Foto</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-frambuesas-y-crema.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-fresa.webp" alt="Tarta Frambuesas y Crema"></div><div class="n">Tarta Frambuesas y Crema</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-de-petalos-color-vino.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petalos-vino.webp" alt="Tarta de pétalos color vino"></div><div class="n">Tarta de pétalos color vino</div><div class="pr">Desde 80€</div></a><a class="rel-card" href="../tartas/tarta-petite-vintage-rojo-borgona.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petite-vintage-portada.webp" alt="Tarta Petite Vintage (Rojo Borgoña)"></div><div class="n">Tarta Petite Vintage (Rojo Borgoña)</div><div class="pr">Desde 60€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

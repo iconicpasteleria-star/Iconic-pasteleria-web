@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-pink-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintagerosa.webp" alt="Tarta Pink Vintage"></div><div class="n">Tarta Pink Vintage</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-corazon-turquesa-y-marfil.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-heart-cake.webp" alt="Tarta Corazón Turquesa y Marfil"></div><div class="n">Tarta Corazón Turquesa y Marfil</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-beige.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-beige.webp" alt="Tarta Beige"></div><div class="n">Tarta Beige</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-corazon-otono.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/corazon-otono.webp" alt="Tarta Corazón Otoño"></div><div class="n">Tarta Corazón Otoño</div><div class="pr">Desde 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/burgundy-heart.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/corazon_burgundy.webp" alt="Burgundy Heart"></div><div class="n">Burgundy Heart</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-arbol-de-navidad.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/arbol1.webp" alt="Tarta Árbol de Navidad"></div><div class="n">Tarta Árbol de Navidad</div><div class="pr">Desde 70€</div></a><a class="rel-card" href="../tartas/tarta-bruja.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-bruja.webp" alt="Tarta Bruja"></div><div class="n">Tarta Bruja</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-flores-naturales.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/floral-portada.webp" alt="Tarta Flores Naturales"></div><div class="n">Tarta Flores Naturales</div><div class="pr">Desde 70€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

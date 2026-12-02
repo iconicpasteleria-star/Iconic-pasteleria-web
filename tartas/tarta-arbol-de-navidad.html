@@ -681,7 +681,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-bruja.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-bruja.webp" alt="Tarta Bruja"></div><div class="n">Tarta Bruja</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../iconic-producto.html?id=testprueba"><div class="ph"><img src="https://iconicpasteleria.com/fotos/s8.jpeg" alt="Producto de Prueba (no publicar)"></div><div class="n">Producto de Prueba (no publicar)</div><div class="pr">Desde 1€</div></a><a class="rel-card" href="../tartas/turquoise-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-turquesa-portada.webp" alt="Turquoise Vintage"></div><div class="n">Turquoise Vintage</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-de-petalos-con-gemas.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/gemcake-blanca-1.webp" alt="Tarta de pétalos con gemas"></div><div class="n">Tarta de pétalos con gemas</div><div class="pr">Desde 80€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-bruja.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-bruja.webp" alt="Tarta Bruja"></div><div class="n">Tarta Bruja</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-flores-naturales.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/floral-portada.webp" alt="Tarta Flores Naturales"></div><div class="n">Tarta Flores Naturales</div><div class="pr">Desde 70€</div></a><a class="rel-card" href="../tartas/tarta-calendario-comestible.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_portada.webp" alt="Tarta Calendario Comestible"></div><div class="n">Tarta Calendario Comestible</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/ring-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/ring-cake.webp" alt="Ring Cake"></div><div class="n">Ring Cake</div><div class="pr">Desde 70€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2202,12 +2202,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

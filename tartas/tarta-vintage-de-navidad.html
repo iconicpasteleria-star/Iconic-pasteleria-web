@@ -681,7 +681,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-vintage-scorpio.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/virgo.webp" alt="Tarta Vintage Scorpio"></div><div class="n">Tarta Vintage Scorpio</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/vintage-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/frambuesa-portada.webp" alt="Vintage Cake"></div><div class="n">Vintage Cake</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-calendario-comestible.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_portada.webp" alt="Tarta Calendario Comestible"></div><div class="n">Tarta Calendario Comestible</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-calendario-lazos-negros.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-calendario-negra.webp" alt="Tarta calendario lazos negros"></div><div class="n">Tarta calendario lazos negros</div><div class="pr">Desde 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-vintage-scorpio.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/virgo.webp" alt="Tarta Vintage Scorpio"></div><div class="n">Tarta Vintage Scorpio</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-vintage-frambuesas.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-portada.webp" alt="Tarta Vintage Frambuesas"></div><div class="n">Tarta Vintage Frambuesas</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-calendario.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_nueva.webp" alt="Tarta calendario"></div><div class="n">Tarta calendario</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/red-vintage-love.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/red-vintage-love.webp" alt="Red Vintage Love"></div><div class="n">Red Vintage Love</div><div class="pr">Desde 60€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2202,12 +2202,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

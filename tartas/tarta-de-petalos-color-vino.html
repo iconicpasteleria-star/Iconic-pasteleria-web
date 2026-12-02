@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-cumpleanos-sprinkles.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/birthday-3.webp" alt="Tarta Cumpleaños Sprinkles"></div><div class="n">Tarta Cumpleaños Sprinkles</div><div class="pr">Desde 55€</div></a><a class="rel-card" href="../tartas/tarta-libro.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Tarta Libro"></div><div class="n">Tarta Libro</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/vintage-book-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Vintage Book Cake"></div><div class="n">Vintage Book Cake</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-corazon-burdeos-con-perlas.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/burgundy-heart.webp" alt="Tarta Corazón Burdeos con Perlas"></div><div class="n">Tarta Corazón Burdeos con Perlas</div><div class="pr">Desde 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-petite-vintage-rojo-borgona.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petite-vintage-portada.webp" alt="Tarta Petite Vintage (Rojo Borgoña)"></div><div class="n">Tarta Petite Vintage (Rojo Borgoña)</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-de-petalos-con-gemas.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/gemcake-blanca-1.webp" alt="Tarta de pétalos con gemas"></div><div class="n">Tarta de pétalos con gemas</div><div class="pr">Desde 80€</div></a><a class="rel-card" href="../tartas/tarta-coquette-red-cherries.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cereza1.webp" alt="Tarta Coquette - Red Cherries"></div><div class="n">Tarta Coquette - Red Cherries</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-corazon-rojo-escarlata.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/red-heart.webp" alt="Tarta Corazón Rojo Escarlata"></div><div class="n">Tarta Corazón Rojo Escarlata</div><div class="pr">Desde 60€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

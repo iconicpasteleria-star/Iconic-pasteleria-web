@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">También te puede gustar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/vintage-book-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Vintage Book Cake"></div><div class="n">Vintage Book Cake</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-corazon-burdeos-con-perlas.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/burgundy-heart.webp" alt="Tarta Corazón Burdeos con Perlas"></div><div class="n">Tarta Corazón Burdeos con Perlas</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/bundt-cake-cinnamon-roll.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cinnamon1.webp" alt="Bundt Cake Cinnamon Roll"></div><div class="n">Bundt Cake Cinnamon Roll</div><div class="pr">Precio a consultar</div></a><a class="rel-card" href="../tartas/tarta-corazon-rojo.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-corazon-rojo.webp" alt="Tarta Corazón Rojo"></div><div class="n">Tarta Corazón Rojo</div><div class="pr">Desde 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../tartas/tarta-arbol-de-navidad.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/arbol1.webp" alt="Tarta Árbol de Navidad"></div><div class="n">Tarta Árbol de Navidad</div><div class="pr">Desde 70€</div></a><a class="rel-card" href="../tartas/tarta-bruja.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-bruja.webp" alt="Tarta Bruja"></div><div class="n">Tarta Bruja</div><div class="pr">Desde 60€</div></a><a class="rel-card" href="../tartas/tarta-flores-naturales.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/floral-portada.webp" alt="Tarta Flores Naturales"></div><div class="n">Tarta Flores Naturales</div><div class="pr">Desde 70€</div></a><a class="rel-card" href="../tartas/tarta-calendario-comestible.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_portada.webp" alt="Tarta Calendario Comestible"></div><div class="n">Tarta Calendario Comestible</div><div class="pr">Desde 60€</div></a></div>
   <a class="rel-all" href="../iconic-catalogo.html">Ver toda la colección →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return ['testprueba','jardin-silvestre','book-lover','party-cake'].indexOf(i) < 0; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });
