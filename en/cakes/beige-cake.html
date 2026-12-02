@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">You might also like</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../en/cakes/autumn-heart-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/corazon-otono.webp" alt="Autumn Heart Cake"></div><div class="n">Autumn Heart Cake</div><div class="pr">From €60</div></a><a class="rel-card" href="../../en/cakes/romantic-heart.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/heart-portada.webp" alt="Romantic Heart"></div><div class="n">Romantic Heart</div><div class="pr">From €60</div></a><a class="rel-card" href="../../en/cakes/petal-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petalorosa.jpg" alt="Petal cake"></div><div class="n">Petal cake</div><div class="pr">From €80</div></a><a class="rel-card" href="../../en/cakes/party-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/party-cake-foto.webp" alt="Party Cake"></div><div class="n">Party Cake</div><div class="pr">From €60</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../en/cakes/autumn-heart-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/corazon-otono.webp" alt="Autumn Heart Cake"></div><div class="n">Autumn Heart Cake</div><div class="pr">From €60</div></a><a class="rel-card" href="../../en/cakes/turquoise-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-turquesa-portada.webp" alt="Turquoise Vintage"></div><div class="n">Turquoise Vintage</div><div class="pr">From €60</div></a><a class="rel-card" href="../../en/cakes/petal-cake-with-gems.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/gemcake-blanca-1.webp" alt="Petal cake with gems"></div><div class="n">Petal cake with gems</div><div class="pr">From €80</div></a><a class="rel-card" href="../../en/cakes/gem-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/gemas1.webp" alt="Gem cake"></div><div class="n">Gem cake</div><div class="pr">From €60</div></a></div>
   <a class="rel-all" href="../../en/catalogue.html">See the full collection →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return i !== 'testprueba'; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

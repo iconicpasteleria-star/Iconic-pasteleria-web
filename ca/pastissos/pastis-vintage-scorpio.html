@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">També et pot agradar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/vintage-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/frambuesa-portada.webp" alt="Vintage Cake"></div><div class="n">Vintage Cake</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-calendari-comestible.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_portada.webp" alt="Pastís Calendari Comestible"></div><div class="n">Pastís Calendari Comestible</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-calendari-llacos-negres.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta-calendario-negra.webp" alt="Pastís calendari llaços negres"></div><div class="n">Pastís calendari llaços negres</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-pink-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintagerosa.webp" alt="Pastís Pink Vintage"></div><div class="n">Pastís Pink Vintage</div><div class="pr">Des de 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-vintage-de-gerds.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-portada.webp" alt="Pastís Vintage de Gerds"></div><div class="n">Pastís Vintage de Gerds</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-cor-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cora_a_portada.webp" alt="Pastís Cor Vintage"></div><div class="n">Pastís Cor Vintage</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/ring-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/ring-cake.webp" alt="Ring Cake"></div><div class="n">Ring Cake</div><div class="pr">Des de 70€</div></a><a class="rel-card" href="../../ca/pastissos/burgundy-heart.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/corazon_burgundy.webp" alt="Burgundy Heart"></div><div class="n">Burgundy Heart</div><div class="pr">Des de 60€</div></a></div>
   <a class="rel-all" href="../../ca/cataleg.html">Veure tota la col·lecció →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return i !== 'testprueba'; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

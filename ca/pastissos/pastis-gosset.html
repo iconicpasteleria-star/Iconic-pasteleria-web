@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">També et pot agradar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-flors-pintades.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/artistic.webp" alt="Pastís Flors Pintades"></div><div class="n">Pastís Flors Pintades</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-petite-vintage-vermell-burdeus.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petite-vintage-portada.webp" alt="Pastís Petite Vintage (Vermell Burdeus)"></div><div class="n">Pastís Petite Vintage (Vermell Burdeus)</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-calendari.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/tarta_calendario_nueva.webp" alt="Pastís calendari"></div><div class="n">Pastís calendari</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/red-vintage-love.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/red-vintage-love.webp" alt="Red Vintage Love"></div><div class="n">Red Vintage Love</div><div class="pr">Des de 60€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-flors-pintades.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/artistic.webp" alt="Pastís Flors Pintades"></div><div class="n">Pastís Flors Pintades</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/romantic-heart.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/heart-portada.webp" alt="Romantic Heart"></div><div class="n">Romantic Heart</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-de-petals.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petalorosa.jpg" alt="Pastís de pètals"></div><div class="n">Pastís de pètals</div><div class="pr">Des de 80€</div></a><a class="rel-card" href="../../ca/pastissos/party-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/party-cake-foto.webp" alt="Party Cake"></div><div class="n">Party Cake</div><div class="pr">Des de 60€</div></a></div>
   <a class="rel-all" href="../../ca/cataleg.html">Veure tota la col·lecció →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return i !== 'testprueba'; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });

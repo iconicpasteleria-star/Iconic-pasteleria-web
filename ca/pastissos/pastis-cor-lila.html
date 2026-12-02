@@ -707,7 +707,7 @@ img,video{max-width:100%}
 
 <section class="rel" id="related">
   <h2 class="rel-h">També et pot agradar</h2>
-  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-vintage-de-dos-pisos.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cake-2-pisos-2.webp" alt="Pastís Vintage de Dos Pisos"></div><div class="n">Pastís Vintage de Dos Pisos</div><div class="pr">Des de 100€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-vintage-de-gerds.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-portada.webp" alt="Pastís Vintage de Gerds"></div><div class="n">Pastís Vintage de Gerds</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-cor-vintage.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cora_a_portada.webp" alt="Pastís Cor Vintage"></div><div class="n">Pastís Cor Vintage</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/ring-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/ring-cake.webp" alt="Ring Cake"></div><div class="n">Ring Cake</div><div class="pr">Des de 70€</div></a></div>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-vintage-de-dos-pisos.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/cake-2-pisos-2.webp" alt="Pastís Vintage de Dos Pisos"></div><div class="n">Pastís Vintage de Dos Pisos</div><div class="pr">Des de 100€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-d-aniversari-sprinkles.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/birthday-3.webp" alt="Pastís d'Aniversari Sprinkles"></div><div class="n">Pastís d'Aniversari Sprinkles</div><div class="pr">Des de 55€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-llibre.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Pastís Llibre"></div><div class="n">Pastís Llibre</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/vintage-book-cake.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Vintage Book Cake"></div><div class="n">Vintage Book Cake</div><div class="pr">Des de 60€</div></a></div>
   <a class="rel-all" href="../../ca/cataleg.html">Veure tota la col·lecció →</a>
 </section>
 
@@ -2228,12 +2228,13 @@ img,video{max-width:100%}
   const product = PRODUCTS[pid];
 
   (function relacionados(){
-    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    const ids = Object.keys(PRODUCTS).filter(function(i){ return i !== 'testprueba'; }), i0 = ids.indexOf(pid), out = [];
     for(let k = 1; k < ids.length && out.length < 4; k++){
       const id = ids[(i0 + k * 7) % ids.length];
       if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
     }
     const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    g.innerHTML = '';
     out.forEach(function(id){
       const q = PRODUCTS[id];
       const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });
