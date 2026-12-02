@@ -459,6 +459,21 @@
   #step3-note.err{color:#b3261e;opacity:1}
   @media(max-width:1000px){#nombre-input,#whatsapp-input,#email-input{padding:14px 16px}}
   @media(min-width:1001px){#step3-next{margin-top:auto}}
+
+  /* Te puede gustar */
+  .rel{max-width:1080px;margin:0 auto;padding:0 32px 72px}
+  .rel-h{font-family:'Space Mono',monospace;font-weight:700;font-size:clamp(20px,3vw,28px);letter-spacing:-.3px;margin:0 0 24px}
+  .rel-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 16px}
+  @media(min-width:760px){.rel-grid{grid-template-columns:repeat(4,1fr);gap:24px}}
+  .rel-card{display:block;color:inherit;text-decoration:none}
+  .rel-card .ph{aspect-ratio:4/5;overflow:hidden;background:var(--cream-2);margin-bottom:12px}
+  .rel-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;display:block}
+  .rel-card:hover img{transform:scale(1.04)}
+  .rel-card .n{font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.6px;text-transform:uppercase;line-height:1.4}
+  .rel-card .pr{font-size:13px;opacity:.65;margin-top:3px}
+  .rel-all{display:inline-block;margin-top:28px;font-family:'Space Mono',monospace;font-weight:700;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px;color:inherit;text-decoration:none}
+  /* Precio mas grande en ordenador */
+  @media(min-width:900px){.price-top .price{font-size:34px;letter-spacing:-.6px}.price-top .iva{font-size:14px}}
 </style>
 <style id="fluid-screens">
 /* Pantallas grandes: escala todo el sitio para que no queden bandas vacias ni se vea pequeno */
@@ -502,7 +517,7 @@ img,video{max-width:100%}
 
 
 
-<div class="announce-bar">Peces per encàrrec · Llesta en 48 h</div>
+<div class="announce-bar">Peces per encàrrec · Llesta en 48 h · Lliurament a Barcelona</div>
 
 <nav>
   <div class="in">
@@ -580,25 +595,21 @@ img,video{max-width:100%}
           <span class="caption">Fruits vermells</span>
           <span class="top-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>El més demanat</span>
         </button>
-        <button class="flavor-item" data-flavor="Chocolate y mousse" data-desc="Bizcocho de chocolate relleno con mousse de chocolate.">
+        <button class="flavor-item" data-flavor="Trufa de chocolate" data-desc="Bizcocho de chocolate relleno con mousse de chocolate.">
           <span class="thumb"><img src="https://iconicpasteleria.com/fotos/trufa-de-chocolate.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
-          <span class="caption">Xocolata i mousse</span>
+          <span class="caption">Trufa de xocolata</span>
         </button>
-        <button class="flavor-item" data-flavor="Beso de ángel" data-desc="Bizcocho de vainilla relleno con flan, frosting de queso crema y fresas del día.">
-          <span class="thumb"><img src="https://iconicpasteleria.com/fotos/sabor-beso-de-angel.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
-          <span class="caption">Petó d'àngel</span>
+        <button class="flavor-item" data-flavor="Chocolate y melocotón" data-desc="Bizcocho de chocolate relleno con crema y melocotón.">
+          <span class="thumb"><img src="https://iconicpasteleria.com/fotos/sabor-chocolate-melocoton.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
+          <span class="caption">Xocolata i préssec</span>
         </button>
-        <button class="flavor-item" data-flavor="Tiramisú" data-desc="Bizcocho de café relleno con mascarpone y cacao.">
+        <button class="flavor-item" data-flavor="Tiramisú" data-desc="Bizcocho de café relleno con crema de mascarpone y cacao.">
           <span class="thumb"><img src="../../fotos/s-tiramisu.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
           <span class="caption">Tiramisú</span>
         </button>
         <button class="flavor-item" data-flavor="Red Velvet con frosting de queso crema" data-desc="Bizcocho Red Velvet relleno con frosting de queso crema.">
           <span class="thumb"><img src="https://iconicpasteleria.com/fotos/sabor-velvet.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
           <span class="caption">Red Velvet</span>
-        </button>
-        <button class="flavor-item" data-flavor="Vainilla, crema y melocotón" data-desc="Bizcocho de vainilla relleno con crema y melocotón.">
-          <span class="thumb"><img src="https://iconicpasteleria.com/fotos/melocoton.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
-          <span class="caption">Crema i préssec</span>
         </button>
         <button class="flavor-item" data-flavor="Chocolate y Oreo" data-desc="Bizcocho de chocolate con relleno de oreo.">
           <span class="thumb"><img src="https://iconicpasteleria.com/fotos/oreo.webp" alt="" decoding="async" onerror="imgRetry(this)"></span>
@@ -693,6 +704,12 @@ img,video{max-width:100%}
     </div>
   </aside>
 </main>
+
+<section class="rel" id="related">
+  <h2 class="rel-h">També et pot agradar</h2>
+  <div class="rel-grid" id="rel-grid"><a class="rel-card" href="../../ca/pastissos/pastis-de-gerds-i-crema.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/vintage-fresa.webp" alt="Pastís de Gerds i Crema"></div><div class="n">Pastís de Gerds i Crema</div><div class="pr">Des de 60€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-de-petals-color-vi.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/petalos-vino.webp" alt="Pastís de pètals color vi"></div><div class="n">Pastís de pètals color vi</div><div class="pr">Des de 80€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-d-aniversari-sprinkles.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/birthday-3.webp" alt="Pastís d'Aniversari Sprinkles"></div><div class="n">Pastís d'Aniversari Sprinkles</div><div class="pr">Des de 55€</div></a><a class="rel-card" href="../../ca/pastissos/pastis-llibre.html"><div class="ph"><img src="https://iconicpasteleria.com/fotos/libro1.webp" alt="Pastís Llibre"></div><div class="n">Pastís Llibre</div><div class="pr">Des de 60€</div></a></div>
+  <a class="rel-all" href="../../ca/cataleg.html">Veure tota la col·lecció →</a>
+</section>
 
 <footer style="padding:40px 24px 110px;text-align:center;border-top:1px solid var(--cream-2);font-family:'Space Mono',monospace;font-weight:700;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;line-height:2.2">
   Barcelona · Iconic Pastelería<br>
@@ -929,14 +946,9 @@ img,video{max-width:100%}
     ],
     "sizes": [
       {
-        "label": "Mediano (8 a 10 personas)",
-        "price": 65,
-        "stripe": "STRIPE_LINK_AQUI"
-      },
-      {
-        "label": "Grande (15 a 18 personas)",
-        "price": 85,
-        "stripe": "STRIPE_LINK_AQUI"
+        "label": "Mediano (8 personas)",
+        "price": 70,
+        "stripe": "https://buy.stripe.com/cNi7sEgcd8fKd2w0p39AA0E"
       }
     ],
     "flavors": [
@@ -947,7 +959,7 @@ img,video{max-width:100%}
     ],
     "features": [
       "**Sabor:** Chocolate y praliné de avellanas. Sujeto a revisión si prefieres otro sabor: escríbenos por WhatsApp.",
-      "**Dos tamaños:** Para 8 a 10 personas o para 15 a 18 personas.",
+      "**Un solo tamaño:** Para 8 personas.",
       "**Ideal para:** Nochebuena, Navidad, cenas de empresa y regalos de Navidad.",
       "**Entrega a domicilio:** Te la llevamos con la máxima atención a cualquier punto de Barcelona.",
       "Recogida disponible en Poble-sec, 08004."
@@ -998,17 +1010,17 @@ img,video{max-width:100%}
       {
         "label": "Petite · 15x7cm (5 a 7 personas)",
         "price": 65,
-        "stripe": "STRIPE_LINK_AQUI"
+        "stripe": "https://buy.stripe.com/14A9AM0df1RmfaEdbP9AA0Y"
       },
       {
         "label": "Clásica · 15x15cm (10 a 14 personas)",
         "price": 82,
-        "stripe": "STRIPE_LINK_AQUI"
+        "stripe": "https://buy.stripe.com/aFacMY7FH7bGfaEfjX9AA0Z"
       },
       {
         "label": "Grande · 20 x 16cm (20-25 personas)",
         "price": 104,
-        "stripe": "STRIPE_LINK_AQUI"
+        "stripe": "https://buy.stripe.com/4gMfZae458fK3rWefT9AA10"
       }
     ],
     "flavors": [
@@ -1086,39 +1098,6 @@ img,video{max-width:100%}
       "**Libertad total de sabor:** Te enamora el diseño, ¡pero el interior es todo tuyo! Puedes personalizar este modelo con cualquier sabor de nuestro catálogo.",
       "**Fruta fresca:** frambuesas frescas sobre una corona de rosetones de crema.",
       "**Ideal para:** Cumpleaños elegantes, aniversarios o sorpresas especiales.",
-      "**Entrega a domicilio:** Te la llevamos con la máxima atención a cualquier punto de Barcelona.",
-      "Recogida disponible en Poble-sec, 08004."
-    ]
-  },
-  "corazon-morado": {
-    "name": "Tarta Corazón Morado",
-    "seoTitle": "Tarta Corazón Morado Personalizada en Barcelona | Flores en Crema y Mensaje",
-    "tag": "Cumpleaños · Aniversarios · Barcelona",
-    "desc": "Un corazón con un borde de flores y rosetas de crema en tonos morado y amarillo, y un mensaje escrito a mano en el centro. Romántica, colorida y con mucha personalidad: pensada para dedicar.",
-    "images": [
-      "https://iconicpasteleria.com/fotos/corazon-morado.webp"
-    ],
-    "sizes": [
-      {
-        "label": "Petite · 15x7cm (5 a 7 personas)",
-        "price": 60,
-        "stripe": "https://buy.stripe.com/aFaaEQ0dfanS5A42xb9AA0K"
-      },
-      {
-        "label": "Clásica · 15x15cm (10 a 14 personas)",
-        "price": 77,
-        "stripe": "https://buy.stripe.com/bJeaEQ4tv9jO4w0efT9AA0L"
-      },
-      {
-        "label": "Grande · 20 x 16cm (20-25 personas)",
-        "price": 99,
-        "stripe": "https://buy.stripe.com/3cIdR28JL67CbYsgo19AA0M"
-      }
-    ],
-    "features": [
-      "**Libertad total de sabor:** Te enamora el diseño, ¡pero el interior es todo tuyo! Puedes personalizar este modelo con cualquier sabor de nuestro catálogo.",
-      "**Mensaje personalizado:** escribimos el texto que quieras en el centro de la tarta. Cuéntanoslo por WhatsApp.",
-      "**Ideal para:** Cumpleaños, aniversarios, San Valentín y detalles con dedicatoria.",
       "**Entrega a domicilio:** Te la llevamos con la máxima atención a cualquier punto de Barcelona.",
       "Recogida disponible en Poble-sec, 08004."
     ]
@@ -1256,10 +1235,11 @@ img,video{max-width:100%}
     ]
   },
   "virgo": {
-    "name": "Tarta Virgo",
-    "seoTitle": "Tarta Virgo Personalizada en Barcelona | Lazos Negros y Mensaje del Zodiaco",
+    "name": "Tarta Vintage Scorpio",
+    "hideFlavors": ["Beso de ángel"],
+    "seoTitle": "Tarta Vintage Scorpio en Barcelona | Lazos Negros y Mensaje del Zodiaco",
     "tag": "Cumpleaños · Zodiaco · Barcelona",
-    "desc": "Una tarta blanca con lazos negros y pequeños detalles, y un mensaje inspirado en el signo del zodiaco. Divertida, elegante y muy personal: un regalo con guiño astrológico.",
+    "desc": "Una tarta vintage blanca con lazos negros, pequeñas gemas de colores y un mensaje inspirado en el signo del zodiaco: «Cute but Scorpio». Divertida, elegante y muy personal: un regalo con guiño astrológico.",
     "images": [
       "https://iconicpasteleria.com/fotos/virgo.webp"
     ],
@@ -1283,7 +1263,7 @@ img,video{max-width:100%}
     "features": [
       "**Libertad total de sabor:** Te enamora el diseño, ¡pero el interior es todo tuyo! Puedes personalizar este modelo con cualquier sabor de nuestro catálogo.",
       "**Signo y mensaje a tu medida:** podemos adaptarla a otro signo del zodiaco o al texto que prefieras. Cuéntanoslo por WhatsApp.",
-      "**Ideal para:** Cumpleaños de signo Virgo (o cualquier signo) y regalos con mensaje personalizado.",
+      "**Ideal para:** Cumpleaños de signo Escorpio (o cualquier signo) y regalos con mensaje personalizado.",
       "**Entrega a domicilio:** Te la llevamos con la máxima atención a cualquier punto de Barcelona.",
       "Recogida disponible en Poble-sec, 08004."
     ]
@@ -2247,6 +2227,27 @@ img,video{max-width:100%}
   const pUrl = id => ROOT + (window.IconicUrls ? IconicUrls.product(id, SLANG) : 'iconic-producto.html?id=' + id);
   const product = PRODUCTS[pid];
 
+  (function relacionados(){
+    const ids = Object.keys(PRODUCTS), i0 = ids.indexOf(pid), out = [];
+    for(let k = 1; k < ids.length && out.length < 4; k++){
+      const id = ids[(i0 + k * 7) % ids.length];
+      if(id !== pid && out.indexOf(id) < 0 && PRODUCTS[id].images && PRODUCTS[id].images.length) out.push(id);
+    }
+    const g = document.getElementById('rel-grid'); if(!g || !out.length) return;
+    out.forEach(function(id){
+      const q = PRODUCTS[id];
+      const prices = (q.sizes || []).map(function(z){ return z.price; }).filter(function(n){ return typeof n === 'number'; });
+      const a = document.createElement('a'); a.className = 'rel-card'; a.href = pUrl(id);
+      const ph = document.createElement('div'); ph.className = 'ph';
+      const im = document.createElement('img'); im.src = q.images[0]; im.alt = q.name; im.loading = 'lazy'; im.decoding = 'async'; ph.appendChild(im);
+      const n = document.createElement('div'); n.className = 'n'; n.textContent = q.name;
+      const pr = document.createElement('div'); pr.className = 'pr'; pr.textContent = (q.consultPrice || !prices.length) ? 'Precio a consultar' : 'Desde ' + Math.min.apply(null, prices) + '€';
+      a.appendChild(ph); a.appendChild(n); a.appendChild(pr); g.appendChild(a);
+    });
+    document.getElementById('related').hidden = false;
+  })();
+
+  if(product.hideFlavors){document.querySelectorAll('#flavors .flavor-item').forEach(function(b){if(product.hideFlavors.indexOf(b.dataset.flavor)>-1)b.remove();});}
   if(product.flavors && product.flavors.length){
     const fg = document.getElementById('flavors');
     fg.innerHTML = '';
