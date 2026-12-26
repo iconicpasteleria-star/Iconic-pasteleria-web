@@ -325,87 +325,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-arbre-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/christmas-tree-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-arbre-de-nadal.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-arbre-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/christmas-tree-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/christmas-tree-cake.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-arbre-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/christmas-tree-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-arbol-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/bundt-cake-de-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/cinnamon-roll-bundt-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/bundt-cake-de-cinnamon-roll.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/bundt-cake-de-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/cinnamon-roll-bundt-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/cinnamon-roll-bundt-cake.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/bundt-cake-de-cinnamon-roll.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/cinnamon-roll-bundt-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/bundt-cake-cinnamon-roll.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/vintage-christmas-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-vintage-de-nadal.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/vintage-christmas-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/vintage-christmas-cake.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-de-nadal.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/vintage-christmas-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-de-navidad.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://iconicpasteleria.com/tartas/tarta-corazon-lila.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-lila.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-lila.html"/>
@@ -618,33 +537,6 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-de-dos-pisos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-vintage-cake.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-color-vi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/wine-coloured-petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-color-vi.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-color-vi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/wine-coloured-petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/wine-coloured-petal-cake.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-color-vi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/wine-coloured-petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-color-vino.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -865,33 +757,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iconicpasteleria.com/tartas/turquoise-vintage.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/turquoise-vintage.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/turquoise-vintage.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/turquoise-vintage.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/turquoise-vintage.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://iconicpasteleria.com/tartas/tarta-calendario-comestible.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-calendario-comestible.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-calendari-comestible.html"/>
@@ -969,60 +834,6 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-calendari.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/calendar-cake.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-calendario.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/tartas/tarta-de-petalos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-de-petals.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/petal-cake.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-amb-gemmes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake-with-gems.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-amb-gemmes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-amb-gemmes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake-with-gems.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://iconicpasteleria.com/en/cakes/petal-cake-with-gems.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-de-petals-amb-gemmes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/petal-cake-with-gems.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-de-petalos-con-gemas.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1266,6 +1077,330 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/burgundy-heart.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-heart.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/burgundy-heart.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-xocolata-i-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/chocolate-and-pink-heart-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-cor-xocolata-i-rosa.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-xocolata-i-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/chocolate-and-pink-heart-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/chocolate-and-pink-heart-cake.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-xocolata-i-rosa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/chocolate-and-pink-heart-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-chocolate-y-rosa.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vintage-burdeus-amb-llacos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-vintage-heart-cake-with-bows.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-cor-vintage-burdeus-amb-llacos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vintage-burdeus-amb-llacos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-vintage-heart-cake-with-bows.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/burgundy-vintage-heart-cake-with-bows.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vintage-burdeus-amb-llacos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-vintage-heart-cake-with-bows.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-vintage-burdeos-con-lazos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vermell-amb-llacos-i-perles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-heart-cake-with-bows-and-pearls.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-cor-vermell-amb-llacos-i-perles.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vermell-amb-llacos-i-perles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-heart-cake-with-bows-and-pearls.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/red-heart-cake-with-bows-and-pearls.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-vermell-amb-llacos-i-perles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-heart-cake-with-bows-and-pearls.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-rojo-con-lazos-y-perlas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-minimalista-beix-amb-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/minimalist-beige-cake-with-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-minimalista-beix-amb-missatge.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-minimalista-beix-amb-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/minimalist-beige-cake-with-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/minimalist-beige-cake-with-message.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-minimalista-beix-amb-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/minimalist-beige-cake-with-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-minimalista-beige-con-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-dos-pisos-rosa-i-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-pink-and-burgundy-vintage-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-vintage-dos-pisos-rosa-i-burdeus.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-dos-pisos-rosa-i-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-pink-and-burgundy-vintage-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/two-tier-pink-and-burgundy-vintage-cake.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-dos-pisos-rosa-i-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-pink-and-burgundy-vintage-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-dos-pisos-rosa-y-burdeos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-vintage-vermell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-vintage-long-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/long-cake-vintage-vermell.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-vintage-vermell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-vintage-long-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/red-vintage-long-cake.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-vintage-vermell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/red-vintage-long-cake.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-vintage-rojo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-rosa-i-vermell-amb-llac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/pink-and-red-vintage-cake-with-bow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-vintage-rosa-i-vermell-amb-llac.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-rosa-i-vermell-amb-llac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/pink-and-red-vintage-cake-with-bow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/pink-and-red-vintage-cake-with-bow.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-vintage-rosa-i-vermell-amb-llac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/pink-and-red-vintage-cake-with-bow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-vintage-rosa-y-rojo-con-lazo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-amb-clavells-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/long-cake-with-fresh-carnations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/long-cake-amb-clavells-naturals.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-amb-clavells-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/long-cake-with-fresh-carnations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/long-cake-with-fresh-carnations.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/long-cake-amb-clavells-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/long-cake-with-fresh-carnations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/long-cake-con-claveles-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-burdeus-amb-volants-i-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-heart-cake-with-ruffles-and-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-cor-burdeus-amb-volants-i-missatge.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-burdeus-amb-volants-i-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-heart-cake-with-ruffles-and-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/burgundy-heart-cake-with-ruffles-and-message.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-cor-burdeus-amb-volants-i-missatge.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/burgundy-heart-cake-with-ruffles-and-message.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-corazon-burdeos-con-volantes-y-mensaje.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-blanc-amb-gerds-fresques.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/white-cake-with-fresh-raspberries.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-blanc-amb-gerds-fresques.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-blanc-amb-gerds-fresques.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/white-cake-with-fresh-raspberries.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/white-cake-with-fresh-raspberries.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-blanc-amb-gerds-fresques.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/white-cake-with-fresh-raspberries.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-blanca-con-frambuesas-frescas.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-llibre-obert-amb-flors-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/open-book-cake-with-fresh-flowers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-llibre-obert-amb-flors-naturals.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-llibre-obert-amb-flors-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/open-book-cake-with-fresh-flowers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/open-book-cake-with-fresh-flowers.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-llibre-obert-amb-flors-naturals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/open-book-cake-with-fresh-flowers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-libro-abierto-con-flores-naturales.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-dos-pisos-amb-calles-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-cake-with-burgundy-calla-lilies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/ca/pastissos/pastis-dos-pisos-amb-calles-burdeus.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-dos-pisos-amb-calles-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-cake-with-burgundy-calla-lilies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iconicpasteleria.com/en/cakes/two-tier-cake-with-burgundy-calla-lilies.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://iconicpasteleria.com/ca/pastissos/pastis-dos-pisos-amb-calles-burdeus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iconicpasteleria.com/en/cakes/two-tier-cake-with-burgundy-calla-lilies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iconicpasteleria.com/tartas/tarta-dos-pisos-con-calas-burdeos.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
