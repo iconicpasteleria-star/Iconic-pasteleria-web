@@ -127,7 +127,6 @@
   .hs-d img{animation:hsD 10s ease-in-out infinite both}
   @keyframes hsM{0%{opacity:0;transform:scale(1)}6%{opacity:1}25%{opacity:1}31%{opacity:0}100%{opacity:0;transform:scale(1.06)}}
   @keyframes hsD{0%{opacity:0}6%{opacity:1}50%{opacity:1}56%{opacity:0}100%{opacity:0}}
-  @media(max-width:639px){.hero{aspect-ratio:4/5;max-height:88vh}}
   @media(min-width:640px){.hs-m{display:none}.hs-d{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}.hs-col{position:relative;overflow:hidden}}
   @media(prefers-reduced-motion:reduce){.hs img{animation:none}.hs-m img:first-child,.hs-col img:first-child{opacity:1}}
   .hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,0.55) 0%,rgba(0,0,0,0.05) 32%,rgba(0,0,0,0.05) 68%,rgba(0,0,0,0.4) 100%)}
@@ -509,11 +508,13 @@ img,video{max-width:100%}
 
 <section class="hero">
   <!-- HERO FOTOS: para volver al video, sustituye estos dos .hs por el video original (abajo) -->
+  <!-- HERO FOTOS (guardadas por si se vuelven a usar):
   <div class="hs hs-m"><img src="https://iconicpasteleria.com/fotos/inicio-dos-modelos.webp" alt="Dos modelos en un salón vintage junto a una tarta roja de Iconic Pastelería" width="1080" height="1350" fetchpriority="high" style="animation-delay:0s"><img src="https://iconicpasteleria.com/fotos/inicio-tarta-dos-pisos.webp" alt="Tarta vintage roja de dos pisos con cintas en un salón clásico" width="1080" height="1350" loading="lazy" style="animation-delay:5s"><img src="https://iconicpasteleria.com/fotos/inicio-detalle-tarta.webp" alt="Detalle de tarta vintage roja con lazos junto a una modelo" width="1080" height="1350" loading="lazy" style="animation-delay:10s"><img src="https://iconicpasteleria.com/fotos/inicio-tarta-mesa-dorada.webp" alt="Tarta roja de dos pisos con lazos sobre una mesa dorada" width="1080" height="1350" loading="lazy" style="animation-delay:15s"></div>
   <div class="hs hs-d"><div class="hs-col"><img src="https://iconicpasteleria.com/fotos/inicio-dos-modelos.webp" alt="Dos modelos en un salón vintage junto a una tarta roja de Iconic Pastelería" width="1080" height="1350" fetchpriority="high" style="animation-delay:0s"><img src="https://iconicpasteleria.com/fotos/inicio-tarta-mesa-dorada.webp" alt="Tarta roja de dos pisos con lazos sobre una mesa dorada" width="1080" height="1350" loading="lazy" style="animation-delay:5s"></div><div class="hs-col"><img src="https://iconicpasteleria.com/fotos/inicio-detalle-tarta.webp" alt="Detalle de tarta vintage roja con lazos junto a una modelo" width="1080" height="1350" fetchpriority="high" style="animation:none;opacity:1"></div><div class="hs-col"><img src="https://iconicpasteleria.com/fotos/inicio-tarta-dos-pisos.webp" alt="Tarta vintage roja de dos pisos con cintas en un salón clásico" width="1080" height="1350" fetchpriority="high" style="animation:none;opacity:1"></div></div>
-  <!-- VIDEO ORIGINAL: <video class="hero-media" src="https://iconicpasteleria.com/fotos/hero-video.mp4" poster="https://iconicpasteleria.com/fotos/hero-video-poster.webp" autoplay muted loop playsinline></video> -->
-  <div class="hero-shade"></div>
   <div class="hero-credit">Fotos: <a href="https://www.instagram.com/shikivintage/" target="_blank" rel="noopener">@shikivintage</a> · <a href="https://www.instagram.com/mariast4ling/" target="_blank" rel="noopener">@mariast4ling</a> · <a href="https://www.instagram.com/polnoya/" target="_blank" rel="noopener">@polnoya</a></div>
+  -->
+  <video class="hero-media" src="https://iconicpasteleria.com/fotos/hero-video.mp4" poster="https://iconicpasteleria.com/fotos/hero-video-poster.webp" autoplay muted loop playsinline></video>
+  <div class="hero-shade"></div>
   <div class="hero-caption">
     <div class="tag">La pieza central de tu mesa</div>
     <h1>Tartas por encargo en Barcelona. De las que se guardan en Pinterest antes de encargarse.</h1>
